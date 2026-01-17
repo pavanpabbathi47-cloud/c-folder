@@ -1,0 +1,8 @@
+1. Write an algorithm to solve a problem
+2. If you can’t solve a problem then generalize the problems to think it differently
+3. Divide the problem into small parts.
+4. Start with what you know 
+5. Reduce the complexity of a problem 
+6. Look for analogies [Examples]
+7. Experiment your unique ideas in a new file
+8. Leave the problem if you don’t get it. Similar to sympathy in relationships.
